@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.funvis.mixin","compatibilityLevel":"JAVA_21","client":["TextDisplayAccessor"],"injectors":{"defaultRequire":1}}

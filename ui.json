@@ -1,0 +1,4 @@
+{"providers":[
+ {"type":"ttf","file":"funvis:inter.otf","size":9.0,"oversample":6.0},
+ {"type":"reference","id":"minecraft:default"}
+]}
